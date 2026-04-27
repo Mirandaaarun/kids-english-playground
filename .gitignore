@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+.home/
+.npm-cache/
+dist/
+dist-web/
+*.zip
+.DS_Store
